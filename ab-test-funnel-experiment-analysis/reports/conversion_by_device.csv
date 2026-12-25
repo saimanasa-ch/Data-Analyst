@@ -1,0 +1,5 @@
+device,group,count,mean
+Desktop,Control,6370,0.1967032967032967
+Desktop,Treatment,6445,0.2012412723041117
+Mobile,Control,13575,0.1352486187845304
+Mobile,Treatment,13610,0.15584129316678913

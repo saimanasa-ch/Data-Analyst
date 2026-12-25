@@ -1,0 +1,6 @@
+check,passed
+month is unique,True
+no null MRR values,True
+ending = starting + movements,True
+accounts positive,True
+churned MRR is negative,True
