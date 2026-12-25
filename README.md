@@ -24,6 +24,14 @@ limitations, and rerunnable code.
 | [Causal Incrementality (DiD)](causal-incrementality-difference-in-differences/) | Did the campaign actually cause extra sales? | +8.4% lift, incremental ROAS 1.74x, placebo test passed |
 | [Demand Forecasting & Inventory](demand-forecasting-inventory-optimization/) | How much stock should we hold? | Forecast WAPE 4.6% vs 5.9% baseline; safety stock + reorder points per SKU |
 
+## 📊 Visual highlights
+
+| Churn by contract type | A/B test funnel |
+|---|---|
+| ![Churn by contract type](customer-churn-retention-analysis/reports/charts/churn_by_contract_type.svg) | ![A/B test funnel](ab-test-funnel-experiment-analysis/reports/charts/funnel_by_group.svg) |
+| **Campaign lift (DiD)** | **Demand forecast holdout** |
+| ![Treated vs control](causal-incrementality-difference-in-differences/reports/charts/treated_vs_control.svg) | ![Forecast holdout](demand-forecasting-inventory-optimization/reports/charts/holdout_forecast.svg) |
+
 ## All projects
 
 - [Customer Churn & Retention Analysis](customer-churn-retention-analysis/)
