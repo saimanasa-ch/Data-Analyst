@@ -1,12 +1,13 @@
-# Data Analyst Portfolio — Manu
+# Hi, I'm Manu 👋
 
-Advanced Data Analyst projects focused on turning business questions into
-decisions with SQL, Python, and BI-style KPI analysis.
+I'm building an advanced Data Analyst portfolio focused on turning business
+questions into decisions with SQL, Python, and BI-style KPI analysis.
 
-All projects use clearly labelled synthetic data and include a business
-question, method, headline findings, limitations, and rerunnable code.
+All projects below use clearly labelled synthetic data and include a
+business question, method, headline findings, limitations, and rerunnable
+code.
 
-## Projects
+## Featured projects
 
 - [Customer Churn & Retention Analysis](customer-churn-retention-analysis/)
   — cohort churn, explainable risk tiers, and revenue at risk
@@ -19,13 +20,13 @@ question, method, headline findings, limitations, and rerunnable code.
   — MRR bridge, net revenue retention, LTV, data-quality tests, and a
   forecast holdout
 - [Causal Incrementality: Difference-in-Differences](causal-incrementality-difference-in-differences/)
-  — geo campaign lift, placebo test, incremental ROAS
+  — geo campaign lift, placebo test, and incremental ROAS
 - [Demand Forecasting & Inventory Optimization](demand-forecasting-inventory-optimization/)
-  — time-based holdout, WAPE, safety stock and reorder points
+  — time-based holdout, WAPE, safety stock, and reorder points
 - [Fraud Detection Analytics](fraud-detection-analytics/)
-  — imbalanced classification, PR-AUC, review-capacity trade-offs
+  — imbalanced classification, PR-AUC, and review-capacity trade-offs
 - [NLP Review Sentiment & Aspect Mining](nlp-review-sentiment-aspect-mining/)
-  — aspect extraction, lexicon sentiment, precision/recall/F1
+  — aspect extraction, lexicon sentiment, and precision/recall/F1
 
 ## Tools used in these projects
 
