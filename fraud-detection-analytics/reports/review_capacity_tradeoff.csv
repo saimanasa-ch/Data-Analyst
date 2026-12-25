@@ -1,0 +1,5 @@
+review_capacity_pct,alerts,fraud_caught,precision_at_k,recall_at_k
+0.2,36,36,1.0,0.31
+0.5,90,78,0.867,0.672
+1.0,180,89,0.494,0.767
+2.0,360,98,0.272,0.845

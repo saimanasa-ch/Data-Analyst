@@ -18,10 +18,18 @@ question, method, headline findings, limitations, and rerunnable code.
 - [SaaS Revenue BI: MRR, LTV & Forecast](saas-revenue-bi-mrr-ltv-forecast/)
   — MRR bridge, net revenue retention, LTV, data-quality tests, and a
   forecast holdout
+- [Causal Incrementality: Difference-in-Differences](causal-incrementality-difference-in-differences/)
+  — geo campaign lift, placebo test, incremental ROAS
+- [Demand Forecasting & Inventory Optimization](demand-forecasting-inventory-optimization/)
+  — time-based holdout, WAPE, safety stock and reorder points
+- [Fraud Detection Analytics](fraud-detection-analytics/)
+  — imbalanced classification, PR-AUC, review-capacity trade-offs
+- [NLP Review Sentiment & Aspect Mining](nlp-review-sentiment-aspect-mining/)
+  — aspect extraction, lexicon sentiment, precision/recall/F1
 
 ## Tools used in these projects
 
-SQL · Python (pandas, matplotlib, NumPy) · GitHub
+SQL · Python (pandas, matplotlib, NumPy, SciPy) · GitHub
 
 ## Currently
 

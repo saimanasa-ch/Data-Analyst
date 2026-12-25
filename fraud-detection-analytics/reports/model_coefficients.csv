@@ -1,0 +1,8 @@
+feature,coefficient
+intercept,-4.891
+amount,0.288
+hour,-0.513
+velocity_1h,0.518
+distance_km,0.47
+merchant_risk,0.514
+device_mismatch,0.24
