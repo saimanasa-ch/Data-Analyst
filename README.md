@@ -1,4 +1,4 @@
-# Hi, I'm Manu 👋
+# Hi, I'm Sai Manasa👋
 
 I'm building an advanced Data Analyst portfolio focused on turning business
 questions into decisions with SQL, Python, and BI-style KPI analysis.
